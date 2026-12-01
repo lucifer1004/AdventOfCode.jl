@@ -63,5 +63,6 @@ include("AoC2019.jl")
 include("AoC2023.jl")
 include("AoC2024.jl")
 include("AoC2025.jl")
+include("AoC2026.jl")
 
 end
